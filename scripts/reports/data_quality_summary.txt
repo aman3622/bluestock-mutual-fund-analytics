@@ -1,0 +1,17 @@
+Day 1 Data Quality Summary
+
+Datasets Loaded: 10
+
+Data Quality Checks:
+- Missing value analysis
+- Duplicate row analysis
+- Column validation
+
+Findings:
+- 04_monthly_sip_inflows.csv contains 12 missing values.
+- No duplicate rows found across datasets.
+- All datasets loaded successfully.
+- Column names standardized.
+
+Status:
+Data successfully ingested and processed.
